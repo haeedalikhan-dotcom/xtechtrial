@@ -1,0 +1,11 @@
+{
+  "name": "xtech-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "XTECH Pakistan e-commerce site (zero-dependency Node + SQLite)",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/server.js",
+    "test": "node --disable-warning=ExperimentalWarning test/e2e.js"
+  }
+}
